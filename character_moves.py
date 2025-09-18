@@ -14,13 +14,15 @@ def move_top():
 
 def move_right():
     print('Moving right')
-    for y in range(550, 0, -5):
+    for y in range(550, 50, -5):
         draw_boy(750, y)
     pass
 
 
 def move_bottom():
     print('Moving bottom')
+    for x in range(750, 50, -5):
+        draw_boy(x, 50)
     pass
 
 
@@ -56,7 +58,7 @@ def draw_boy(x: float, y: float):
 while True:
     # move_circle()
     move_rectangle()
-    # break
+    break
     pass
 
 close_canvas()
