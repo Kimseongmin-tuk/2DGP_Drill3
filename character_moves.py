@@ -65,13 +65,17 @@ def move_triangle():
     x3, y3 = 750, 50
     steps = 200
 
+    draw_line(steps, x1, x2, y1, y2)
+
+    pass
+
+
+def draw_line(steps: int, x1: int, x2: int, y1: int, y2: int):
     for i in range(steps + 1):
         n = i / steps
         x = (1 - n) * x1 + n * x2
         y = (1 - n) * y1 + n * y2
         draw_boy(x, y)
-
-    pass
 
 
 while True:
