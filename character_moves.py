@@ -60,6 +60,17 @@ def draw_boy(x: float, y: float):
 
 def move_triangle():
     print('Move Triangle')
+    x1, y1 = 400, 550
+    x2, y2 = 50, 50
+    x3, y3 = 750, 50
+    steps = 200
+
+    for i in range(steps + 1):
+        n = i / steps
+        x = (1 - n) * x1 + n * x2
+        y = (1 - n) * y1 + n * y2
+        draw_boy(x, y)
+
     pass
 
 
