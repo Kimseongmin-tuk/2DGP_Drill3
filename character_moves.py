@@ -81,10 +81,10 @@ def draw_line(steps: int, x1: int, x2: int, y1: int, y2: int):
 
 
 while True:
-    # move_circle()
-    # move_rectangle()
+    move_circle()
+    move_rectangle()
     move_triangle()
-    break
+
     pass
 
 close_canvas()
