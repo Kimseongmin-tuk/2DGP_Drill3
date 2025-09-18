@@ -66,6 +66,8 @@ def move_triangle():
     steps = 200
 
     draw_line(steps, x1, x2, y1, y2)
+    draw_line(steps, x2, x3, y2, y3)
+    draw_line(steps, x3, x1, y3, y1)
 
     pass
 
