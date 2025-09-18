@@ -57,9 +57,16 @@ def draw_boy(x: float, y: float):
     boy.draw_now(x, y)
     delay(0.01)
 
+
+def move_triangle():
+    print('Move Triangle')
+    pass
+
+
 while True:
     # move_circle()
-    move_rectangle()
+    # move_rectangle()
+    move_triangle()
     break
     pass
 
